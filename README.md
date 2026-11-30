@@ -29,3 +29,161 @@ Completed: 0 / 100
 - Reproducible installations
 - Independent learning and implementation
 - Continuous improvement
+
+## Project catalog
+
+All projects below are planned until implemented, tested, documented and reviewed. Repository links will be added only after publication.
+
+### Level 1 — Engineering Foundations
+
+| ID | Project | Status |
+|---|---|---|
+| 001 | Command-Line Task Manager | Planned |
+| 002 | Intelligent File Organizer | Planned |
+| 003 | Personal Expense Tracker | Planned |
+| 004 | Log File Analyzer | Planned |
+| 005 | API-Powered Weather CLI | Planned |
+| 006 | Password Vault | Planned |
+| 007 | URL Health Monitor | Planned |
+| 008 | Concurrent File Downloader | Planned |
+| 009 | Lightweight Version Control | Planned |
+| 010 | Automated Testing Toolkit | Planned |
+
+### Level 2 — Backend Engineering
+
+| ID | Project | Status |
+|---|---|---|
+| 011 | Task Management REST API | Planned |
+| 012 | Library Management Service | Planned |
+| 013 | Authentication Service | Planned |
+| 014 | URL Shortening Service | Planned |
+| 015 | Inventory Management API | Planned |
+| 016 | Appointment Booking Engine | Planned |
+| 017 | Notification Service | Planned |
+| 018 | Searchable Document API | Planned |
+| 019 | Payment Processing Simulator | Planned |
+| 020 | API Gateway and Rate Limiter | Planned |
+
+### Level 3 — Frontend Engineering
+
+| ID | Project | Status |
+|---|---|---|
+| 021 | Responsive Developer Portfolio | Planned |
+| 022 | Interactive Analytics Dashboard | Planned |
+| 023 | Type-Safe Task Manager | Planned |
+| 024 | React Component Library | Planned |
+| 025 | Kanban Project Board | Planned |
+| 026 | E-Commerce Product Explorer | Planned |
+| 027 | Accessible Form Builder | Planned |
+| 028 | Offline-First Notes App | Planned |
+| 029 | Real-Time Chat Interface | Planned |
+| 030 | Frontend Performance Laboratory | Planned |
+
+### Level 4 — Full-Stack Engineering
+
+| ID | Project | Status |
+|---|---|---|
+| 031 | Personal Finance Dashboard | Planned |
+| 032 | Job Application Tracker | Planned |
+| 033 | Tennis Match Analytics Platform | Planned |
+| 034 | Workout Programming Platform | Planned |
+| 035 | Student Assessment Portal | Planned |
+| 036 | Mini E-Commerce Platform | Planned |
+| 037 | Collaborative Notes Workspace | Planned |
+| 038 | Help Desk Ticketing System | Planned |
+| 039 | Feature Flag Management Platform | Planned |
+| 040 | Multi-Tenant SaaS Platform | Planned |
+
+### Level 5 — Systems Engineering
+
+| ID | Project | Status |
+|---|---|---|
+| 041 | Unix Shell | Planned |
+| 042 | Custom Memory Allocator | Planned |
+| 043 | Multithreaded HTTP Server | Planned |
+| 044 | In-Memory Key-Value Store | Planned |
+| 045 | File Synchronization Utility | Planned |
+| 046 | CPU Scheduling Simulator | Planned |
+| 047 | Virtual File System | Planned |
+| 048 | Concurrent Job Scheduler | Planned |
+| 049 | Network Protocol Inspector | Planned |
+| 050 | Embedded Storage Engine | Planned |
+
+### Level 6 — Cloud and DevOps
+
+| ID | Project | Status |
+|---|---|---|
+| 051 | Containerized Application Stack | Planned |
+| 052 | Automated CI/CD Pipeline | Planned |
+| 053 | Serverless API | Planned |
+| 054 | Cloud Infrastructure as Code | Planned |
+| 055 | Kubernetes Application Deployment | Planned |
+| 056 | Application Monitoring Stack | Planned |
+| 057 | Centralized Logging Pipeline | Planned |
+| 058 | Blue-Green Deployment System | Planned |
+| 059 | Cloud Cost Monitoring Tool | Planned |
+| 060 | Developer Self-Service Platform | Planned |
+
+### Level 7 — Data Engineering
+
+| ID | Project | Status |
+|---|---|---|
+| 061 | Automated ETL Pipeline | Planned |
+| 062 | Data Quality Validation Engine | Planned |
+| 063 | Analytical Data Warehouse | Planned |
+| 064 | Event Streaming Pipeline | Planned |
+| 065 | Incremental Data Synchronization | Planned |
+| 066 | Distributed Data Processing | Planned |
+| 067 | Data Workflow Orchestrator | Planned |
+| 068 | Real-Time Analytics Engine | Planned |
+| 069 | Data Lineage Tracker | Planned |
+| 070 | Mini Lakehouse Platform | Planned |
+
+### Level 8 — AI and ML Engineering
+
+| ID | Project | Status |
+|---|---|---|
+| 071 | Machine Learning Prediction API | Planned |
+| 072 | Recommendation Engine | Planned |
+| 073 | Semantic Search Engine | Planned |
+| 074 | Document Intelligence Platform | Planned |
+| 075 | Retrieval-Augmented Generation System | Planned |
+| 076 | Local LLM Inference Gateway | Planned |
+| 077 | Tool-Calling AI Agent | Planned |
+| 078 | AI Agent Evaluation Framework | Planned |
+| 079 | MLOps Training Pipeline | Planned |
+| 080 | Intelligent Workflow Automation Engine | Planned |
+
+### Level 9 — Distributed Systems
+
+| ID | Project | Status |
+|---|---|---|
+| 081 | Distributed Task Queue | Planned |
+| 082 | Event-Driven Microservices | Planned |
+| 083 | Distributed Cache | Planned |
+| 084 | Load Balancer | Planned |
+| 085 | Service Discovery System | Planned |
+| 086 | Distributed Lock Service | Planned |
+| 087 | Event-Sourced Banking Ledger | Planned |
+| 088 | Distributed Transaction Simulator | Planned |
+| 089 | Zero-Trust Authorization Gateway | Planned |
+| 090 | Chaos Engineering Laboratory | Planned |
+
+### Level 10 — Engineering Capstones
+
+| ID | Project | Status |
+|---|---|---|
+| 091 | Mini GitHub Platform | Planned |
+| 092 | Cloud Object Storage Service | Planned |
+| 093 | Distributed Search Engine | Planned |
+| 094 | Real-Time Financial Exchange Simulator | Planned |
+| 095 | Mini Content Delivery Network | Planned |
+| 096 | Observability and Incident Platform | Planned |
+| 097 | Multi-User Online Game Server | Planned |
+| 098 | Mini Serverless Computing Platform | Planned |
+| 099 | Reliable AI Agent Platform | Planned |
+| 100 | Unified Cloud Application Platform | Planned |
+
+## Completion criteria
+
+A project counts as complete after implementation, passing tests, documented setup and limitations, a personal code walkthrough, an independently implemented change, and publication. Build estimates are targets, not guarantees. Advanced projects are deliberately scoped educational implementations, not production-scale replicas.
