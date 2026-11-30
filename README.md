@@ -43,7 +43,7 @@ Statuses reflect verified implementation and publication. Completed additionally
 | ID | Project | Status |
 |---|---|---|
 | 001 | Command-Line Task Manager | Implemented — [Source](https://github.com/davidkairu1999/001-cli-task-manager) |
-| 002 | Intelligent File Organizer | Planned |
+| 002 | Intelligent File Organizer | Implemented — [Source](https://github.com/davidkairu1999/002-intelligent-file-organizer) |
 | 003 | Personal Expense Tracker | Planned |
 | 004 | Log File Analyzer | Planned |
 | 005 | API-Powered Weather CLI | Planned |
