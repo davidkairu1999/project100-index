@@ -36,13 +36,13 @@ Completed: 0 / 100
 
 ## Project catalog
 
-All projects below are planned until implemented, tested, documented and reviewed. Repository links will be added only after publication.
+Statuses reflect verified implementation and publication. Completed additionally requires personal documentation review, a code walkthrough and an independent change. Repository links are included only after publication.
 
 ### Level 1 — Engineering Foundations
 
 | ID | Project | Status |
 |---|---|---|
-| 001 | Command-Line Task Manager | Planned |
+| 001 | Command-Line Task Manager | Implemented — [Source](https://github.com/davidkairu1999/001-cli-task-manager) |
 | 002 | Intelligent File Organizer | Planned |
 | 003 | Personal Expense Tracker | Planned |
 | 004 | Log File Analyzer | Planned |
