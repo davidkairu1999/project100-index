@@ -2,6 +2,10 @@
 
 100 projects. 100 repositories. One engineering journey.
 
+[Live professional portfolio](https://davidkairu1999.github.io/) · [Portfolio source code](https://github.com/davidkairu1999/davidkairu1999.github.io)
+
+Project 000 (Professional Developer Portfolio): implemented and deployed; personal learning review pending. It is separate from the original 100-project curriculum.
+
 ## Progress
 
 Completed: 0 / 100
