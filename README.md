@@ -46,7 +46,7 @@ Statuses reflect verified implementation and publication. Completed additionally
 | 002 | Intelligent File Organizer | Implemented — [Source](https://github.com/davidkairu1999/002-intelligent-file-organizer) |
 | 003 | Personal Expense Tracker | Implemented — [Source](https://github.com/davidkairu1999/003-personal-expense-tracker) |
 | 004 | Log File Analyzer | Implemented — [Source](https://github.com/davidkairu1999/004-log-file-analyzer) |
-| 005 | API-Powered Weather CLI | Planned |
+| 005 | API-Powered Weather CLI | Implemented — [Source](https://github.com/davidkairu1999/005-api-powered-weather-cli) |
 | 006 | Password Vault | Planned |
 | 007 | URL Health Monitor | Planned |
 | 008 | Concurrent File Downloader | Planned |
