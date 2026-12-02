@@ -57,16 +57,16 @@ Statuses reflect verified implementation and publication. Completed additionally
 
 | ID | Project | Status |
 |---|---|---|
-| 011 | Task Management REST API | Planned |
-| 012 | Library Management Service | Planned |
-| 013 | Authentication Service | Planned |
-| 014 | URL Shortening Service | Planned |
-| 015 | Inventory Management API | Planned |
-| 016 | Appointment Booking Engine | Planned |
-| 017 | Notification Service | Planned |
-| 018 | Searchable Document API | Planned |
-| 019 | Payment Processing Simulator | Planned |
-| 020 | API Gateway and Rate Limiter | Planned |
+| 011 | Task Management REST API | Implemented — [Source](https://github.com/davidkairu1999/011-task-management-rest-api) |
+| 012 | Library Management Service | Implemented — [Source](https://github.com/davidkairu1999/012-library-management-service) |
+| 013 | Authentication Service | Implemented — [Source](https://github.com/davidkairu1999/013-authentication-service) |
+| 014 | URL Shortening Service | Implemented — [Source](https://github.com/davidkairu1999/014-url-shortening-service) |
+| 015 | Inventory Management API | Implemented — [Source](https://github.com/davidkairu1999/015-inventory-management-api) |
+| 016 | Appointment Booking Engine | Implemented — [Source](https://github.com/davidkairu1999/016-appointment-booking-engine) |
+| 017 | Notification Service | Implemented — [Source](https://github.com/davidkairu1999/017-notification-service) |
+| 018 | Searchable Document API | Implemented — [Source](https://github.com/davidkairu1999/018-searchable-document-api) |
+| 019 | Payment Processing Simulator | Implemented — [Source](https://github.com/davidkairu1999/019-payment-processing-simulator) |
+| 020 | API Gateway and Rate Limiter | Implemented — [Source](https://github.com/davidkairu1999/020-api-gateway-and-rate-limiter) |
 
 ### Level 3 — Frontend Engineering
 
