@@ -47,11 +47,11 @@ Statuses reflect verified implementation and publication. Completed additionally
 | 003 | Personal Expense Tracker | Implemented — [Source](https://github.com/davidkairu1999/003-personal-expense-tracker) |
 | 004 | Log File Analyzer | Implemented — [Source](https://github.com/davidkairu1999/004-log-file-analyzer) |
 | 005 | API-Powered Weather CLI | Implemented — [Source](https://github.com/davidkairu1999/005-api-powered-weather-cli) |
-| 006 | Password Vault | Planned |
-| 007 | URL Health Monitor | Planned |
-| 008 | Concurrent File Downloader | Planned |
-| 009 | Lightweight Version Control | Planned |
-| 010 | Automated Testing Toolkit | Planned |
+| 006 | Password Vault | Implemented — [Source](https://github.com/davidkairu1999/006-password-vault) |
+| 007 | URL Health Monitor | Implemented — [Source](https://github.com/davidkairu1999/007-url-health-monitor) |
+| 008 | Concurrent File Downloader | Implemented — [Source](https://github.com/davidkairu1999/008-concurrent-file-downloader) |
+| 009 | Lightweight Version Control | Implemented — [Source](https://github.com/davidkairu1999/009-lightweight-version-control) |
+| 010 | Automated Testing Toolkit | Implemented — [Source](https://github.com/davidkairu1999/010-automated-testing-toolkit) |
 
 ### Level 2 — Backend Engineering
 
