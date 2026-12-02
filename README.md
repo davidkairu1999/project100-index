@@ -10,7 +10,9 @@ Project 000 (Professional Developer Portfolio): implemented and deployed; person
 
 Completed: 0 / 100
 
-Implemented: 30 / 100. Personal documentation review, walkthroughs and independent changes remain pending.
+Implemented: 40 / 100. Personal documentation review, walkthroughs and independent changes remain pending.
+
+Planned: 60 / 100.
 
 ## Curriculum
 
@@ -89,16 +91,16 @@ Statuses reflect verified implementation and publication. Completed additionally
 
 | ID | Project | Status |
 |---|---|---|
-| 031 | Personal Finance Dashboard | Planned |
-| 032 | Job Application Tracker | Planned |
-| 033 | Tennis Match Analytics Platform | Planned |
-| 034 | Workout Programming Platform | Planned |
-| 035 | Student Assessment Portal | Planned |
-| 036 | Mini E-Commerce Platform | Planned |
-| 037 | Collaborative Notes Workspace | Planned |
-| 038 | Help Desk Ticketing System | Planned |
-| 039 | Feature Flag Management Platform | Planned |
-| 040 | Multi-Tenant SaaS Platform | Planned |
+| 031 | Personal Finance Dashboard | Implemented — [Source](https://github.com/davidkairu1999/031-personal-finance-dashboard) |
+| 032 | Job Application Tracker | Implemented — [Source](https://github.com/davidkairu1999/032-job-application-tracker) |
+| 033 | Tennis Match Analytics Platform | Implemented — [Source](https://github.com/davidkairu1999/033-tennis-match-analytics-platform) |
+| 034 | Workout Programming Platform | Implemented — [Source](https://github.com/davidkairu1999/034-workout-programming-platform) |
+| 035 | Student Assessment Portal | Implemented — [Source](https://github.com/davidkairu1999/035-student-assessment-portal) |
+| 036 | Mini E-Commerce Platform | Implemented — [Source](https://github.com/davidkairu1999/036-mini-e-commerce-platform) |
+| 037 | Collaborative Notes Workspace | Implemented — [Source](https://github.com/davidkairu1999/037-collaborative-notes-workspace) |
+| 038 | Help Desk Ticketing System | Implemented — [Source](https://github.com/davidkairu1999/038-help-desk-ticketing-system) |
+| 039 | Feature Flag Management Platform | Implemented — [Source](https://github.com/davidkairu1999/039-feature-flag-management-platform) |
+| 040 | Multi-Tenant SaaS Platform | Implemented — [Source](https://github.com/davidkairu1999/040-multi-tenant-saas-platform) |
 
 ### Level 5 — Systems Engineering
 
