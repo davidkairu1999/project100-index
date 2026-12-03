@@ -10,9 +10,9 @@ Project 000 (Professional Developer Portfolio): implemented and deployed; person
 
 Completed: 0 / 100
 
-Implemented: 40 / 100. Personal documentation review, walkthroughs and independent changes remain pending.
+Implemented: 50 / 100. Personal documentation review, walkthroughs and independent changes remain pending.
 
-Planned: 60 / 100.
+Planned: 50 / 100.
 
 ## Curriculum
 
@@ -106,16 +106,16 @@ Statuses reflect verified implementation and publication. Completed additionally
 
 | ID | Project | Status |
 |---|---|---|
-| 041 | Unix Shell | Planned |
-| 042 | Custom Memory Allocator | Planned |
-| 043 | Multithreaded HTTP Server | Planned |
-| 044 | In-Memory Key-Value Store | Planned |
-| 045 | File Synchronization Utility | Planned |
-| 046 | CPU Scheduling Simulator | Planned |
-| 047 | Virtual File System | Planned |
-| 048 | Concurrent Job Scheduler | Planned |
-| 049 | Network Protocol Inspector | Planned |
-| 050 | Embedded Storage Engine | Planned |
+| 041 | Unix Shell | Implemented — [Source](https://github.com/davidkairu1999/041-unix-shell) |
+| 042 | Custom Memory Allocator | Implemented — [Source](https://github.com/davidkairu1999/042-custom-memory-allocator) |
+| 043 | Multithreaded HTTP Server | Implemented — [Source](https://github.com/davidkairu1999/043-multithreaded-http-server) |
+| 044 | In-Memory Key-Value Store | Implemented — [Source](https://github.com/davidkairu1999/044-in-memory-key-value-store) |
+| 045 | File Synchronization Utility | Implemented — [Source](https://github.com/davidkairu1999/045-file-synchronization-utility) |
+| 046 | CPU Scheduling Simulator | Implemented — [Source](https://github.com/davidkairu1999/046-cpu-scheduling-simulator) |
+| 047 | Virtual File System | Implemented — [Source](https://github.com/davidkairu1999/047-virtual-file-system) |
+| 048 | Concurrent Job Scheduler | Implemented — [Source](https://github.com/davidkairu1999/048-concurrent-job-scheduler) |
+| 049 | Network Protocol Inspector | Implemented — [Source](https://github.com/davidkairu1999/049-network-protocol-inspector) |
+| 050 | Embedded Storage Engine | Implemented — [Source](https://github.com/davidkairu1999/050-embedded-storage-engine) |
 
 ### Level 6 — Cloud and DevOps
 
