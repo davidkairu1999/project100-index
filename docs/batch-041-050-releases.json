@@ -1,0 +1,1026 @@
+{
+  "date": "2026-12-02",
+  "baseline": {
+    "portfolio_sha": "b681b14926b68bc6b8bddbbb0b69e6599b8f19f7",
+    "index_sha": "86a2a88c5d6698c06ed76987bc8a6e292c711b2b",
+    "curriculum_sha256": "85b89abe64a1bc13a3a03cca4ce8d981567cd54ede3a49ba3dd2e35e3245e030",
+    "implemented": 40,
+    "planned": 60,
+    "completed": 0
+  },
+  "shared_integration": "PASS",
+  "releases": [
+    {
+      "id": "041",
+      "title": "Unix Shell",
+      "repository": "davidkairu1999/041-unix-shell",
+      "status": "PASS",
+      "sha": "8c9c6bb4acdd71a786052bdbae215a54d4291ec9",
+      "ci_run": 47021194803,
+      "ci_url": "https://github.com/davidkairu1999/041-unix-shell/actions/runs/47021194803",
+      "clean_macos_archive": "PASS",
+      "verified_blob_count": 25,
+      "verification": {
+        "project": "041",
+        "date": "2026-12-02",
+        "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+        "platform": "Darwin arm64",
+        "parser_assertions": 83,
+        "executor_assertions": 51,
+        "integration_tests": 37,
+        "checks": {
+          "normal": "PASS",
+          "debug": "PASS",
+          "asan": "PASS",
+          "ubsan": "PASS",
+          "coverage": "PASS",
+          "demo": "PASS"
+        },
+        "coverage": {
+          "branches": {
+            "count": 369,
+            "covered": 274,
+            "notcovered": 95,
+            "percent": 74.25474254742548
+          },
+          "functions": {
+            "count": 16,
+            "covered": 16,
+            "percent": 100
+          },
+          "instantiations": {
+            "count": 18,
+            "covered": 18,
+            "percent": 100
+          },
+          "lines": {
+            "count": 389,
+            "covered": 325,
+            "percent": 83.54755784061697
+          },
+          "mcdc": {
+            "count": 0,
+            "covered": 0,
+            "notcovered": 0,
+            "percent": 0
+          },
+          "regions": {
+            "count": 659,
+            "covered": 536,
+            "notcovered": 123,
+            "percent": 81.33535660091047
+          }
+        },
+        "learning": {
+          "documentationReviewed": false,
+          "personalWalkthrough": false,
+          "independentChange": false
+        },
+        "python": "Python 3.10.11 (confirmed clean-archive runtime)"
+      },
+      "challenge": "Opt-in append redirection with regular-file checks and focused tests; unimplemented.",
+      "clean_macos_archive_sha": "220bf9c0d03b450e361a18fd09157e1538f80d17",
+      "clean_archive_relation": "Production source equivalent; final change corrects documented Python version."
+    },
+    {
+      "id": "042",
+      "title": "Custom Memory Allocator",
+      "repository": "davidkairu1999/042-custom-memory-allocator",
+      "status": "PASS",
+      "sha": "0cabe23f03eb0b93163ea881457ef6839f4a049a",
+      "ci_run": 47021216520,
+      "ci_url": "https://github.com/davidkairu1999/042-custom-memory-allocator/actions/runs/47021216520",
+      "clean_macos_archive": "PASS",
+      "verified_blob_count": 20,
+      "verification": {
+        "project": "042",
+        "date": "2026-12-02",
+        "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+        "platform": "Darwin arm64",
+        "python": "Python 3.10.11",
+        "unit_cases": 14,
+        "unit_assertions": 760448,
+        "randomized_operations": 2000,
+        "integration_tests": 8,
+        "checks": {
+          "normal": "PASS",
+          "debug": "PASS",
+          "test": "PASS",
+          "asan": "PASS",
+          "ubsan": "PASS",
+          "coverage": "PASS",
+          "demo": "PASS"
+        },
+        "coverage": {
+          "branches": {
+            "count": 156,
+            "covered": 122,
+            "notcovered": 34,
+            "percent": 78.2051282051282
+          },
+          "functions": {
+            "count": 16,
+            "covered": 16,
+            "percent": 100
+          },
+          "instantiations": {
+            "count": 17,
+            "covered": 17,
+            "percent": 100
+          },
+          "lines": {
+            "count": 189,
+            "covered": 182,
+            "percent": 96.29629629629629
+          },
+          "mcdc": {
+            "count": 0,
+            "covered": 0,
+            "notcovered": 0,
+            "percent": 0
+          },
+          "regions": {
+            "count": 270,
+            "covered": 254,
+            "notcovered": 16,
+            "percent": 94.07407407407408
+          }
+        },
+        "audit": "Not applicable: no third-party C runtime dependencies; no vulnerability-audit result claimed.",
+        "tsan": "Not applicable: single-threaded allocator.",
+        "learning": {
+          "documentationReviewed": false,
+          "personalWalkthrough": false,
+          "independentChange": false
+        }
+      },
+      "challenge": "arena_realloc preserving existing allocations on failure; unimplemented.",
+      "clean_macos_archive_sha": "0cabe23f03eb0b93163ea881457ef6839f4a049a"
+    },
+    {
+      "id": "043",
+      "title": "Multithreaded HTTP Server",
+      "repository": "davidkairu1999/043-multithreaded-http-server",
+      "status": "PASS",
+      "sha": "7f54e33a188b2105ae2baf4f8e65eac00e2ffbf1",
+      "ci_run": 47023262060,
+      "ci_url": "https://github.com/davidkairu1999/043-multithreaded-http-server/actions/runs/47023262060",
+      "clean_macos_archive": "PASS",
+      "linux_tsan": "PASS full suite (job143969931319 log verified)",
+      "verified_blob_count": 31,
+      "verification": {
+        "project": "043",
+        "date": "2026-12-02",
+        "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+        "platform": "Darwin arm64",
+        "python": "Python 3.10.11",
+        "unit_cases": 21,
+        "unit_case_groups": {
+          "http": 9,
+          "pool": 4,
+          "io": 8
+        },
+        "unit_assertions_in_recorded_normal_run": {
+          "http": 1088,
+          "pool": 1063,
+          "io": 52
+        },
+        "assertion_count_note": "Pool wait-loop checks can vary with scheduling; named cases and expected outcomes are stable.",
+        "malformed_inputs": 1000,
+        "pool_stress_repetitions": 20,
+        "integration_tests": 17,
+        "checks": {
+          "normal": "PASS",
+          "debug": "PASS",
+          "test": "PASS",
+          "asan": "PASS",
+          "ubsan": "PASS",
+          "tsan": "PASS",
+          "coverage": "PASS",
+          "demo": "PASS"
+        },
+        "coverage": {
+          "branches": {
+            "count": 595,
+            "covered": 414,
+            "notcovered": 181,
+            "percent": 69.5798319327731
+          },
+          "functions": {
+            "count": 25,
+            "covered": 24,
+            "percent": 96
+          },
+          "instantiations": {
+            "count": 28,
+            "covered": 27,
+            "percent": 96.42857142857143
+          },
+          "lines": {
+            "count": 496,
+            "covered": 442,
+            "percent": 89.11290322580645
+          },
+          "mcdc": {
+            "count": 0,
+            "covered": 0,
+            "notcovered": 0,
+            "percent": 0
+          },
+          "regions": {
+            "count": 963,
+            "covered": 828,
+            "notcovered": 135,
+            "percent": 85.98130841121495
+          }
+        },
+        "tsan": {
+          "status": "pass",
+          "stage": "full suite",
+          "reason": ""
+        },
+        "audit": "Not applicable: no third-party C runtime dependencies; no vulnerability-audit result claimed.",
+        "linux_ci": "Publication and matching workflow evidence belong to the release checkpoint; local results do not establish remote success.",
+        "learning": {
+          "documentationReviewed": false,
+          "personalWalkthrough": false,
+          "independentChange": false
+        }
+      },
+      "challenge": "Synchronized per-route counts and latency metrics; unimplemented.",
+      "clean_macos_archive_sha": "7f54e33a188b2105ae2baf4f8e65eac00e2ffbf1"
+    },
+    {
+      "id": "044",
+      "title": "In-Memory Key-Value Store",
+      "repository": "davidkairu1999/044-in-memory-key-value-store",
+      "status": "PASS",
+      "sha": "5cc59432d3727f48cb63f438f00411e22b71ca52",
+      "ci_run": 47024722997,
+      "ci_url": "https://github.com/davidkairu1999/044-in-memory-key-value-store/actions/runs/47024722997",
+      "verified_blob_count": 21,
+      "verification": {
+        "project": "044",
+        "date": "2026-12-02",
+        "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+        "platform": "Darwin arm64",
+        "python": "Python 3.10.11",
+        "unit_cases": 13,
+        "unit_assertions": 259028,
+        "randomized_operations": 2000,
+        "integration_tests": 16,
+        "checks": {
+          "normal": "PASS",
+          "debug": "PASS",
+          "test": "PASS",
+          "asan": "PASS",
+          "ubsan": "PASS",
+          "coverage": "PASS",
+          "demo": "PASS"
+        },
+        "coverage": {
+          "branches": {
+            "count": 409,
+            "covered": 331,
+            "notcovered": 78,
+            "percent": 80.92909535452323
+          },
+          "functions": {
+            "count": 24,
+            "covered": 24,
+            "percent": 100
+          },
+          "instantiations": {
+            "count": 26,
+            "covered": 26,
+            "percent": 100
+          },
+          "lines": {
+            "count": 432,
+            "covered": 423,
+            "percent": 97.91666666666666
+          },
+          "mcdc": {
+            "count": 0,
+            "covered": 0,
+            "notcovered": 0,
+            "percent": 0
+          },
+          "regions": {
+            "count": 640,
+            "covered": 611,
+            "notcovered": 29,
+            "percent": 95.46875
+          }
+        },
+        "audit": "Not applicable: no third-party C runtime dependencies; no vulnerability-audit result claimed.",
+        "tsan": "Not applicable: single-threaded store.",
+        "learning": {
+          "documentationReviewed": false,
+          "personalWalkthrough": false,
+          "independentChange": false
+        }
+      },
+      "challenge": "Bounded LRU eviction with defined TTL interaction; unimplemented.",
+      "clean_macos_archive": "PASS",
+      "clean_macos_archive_sha": "38e0e17d801b0f214751c28ef72c9c3fd786dc65",
+      "clean_archive_relation": "Production source equivalent; final change adds whitespace attributes for meaningful demo tabs."
+    },
+    {
+      "id": "045",
+      "title": "File Synchronization Utility",
+      "repository": "davidkairu1999/045-file-synchronization-utility",
+      "status": "PASS",
+      "sha": "8bad0a7cbba40c2e305a68836996af3b081261e1",
+      "ci_run": 47027952267,
+      "ci_url": "https://github.com/davidkairu1999/045-file-synchronization-utility/actions/runs/47027952267",
+      "verified_blob_count": 27,
+      "verification": {
+        "project": "045",
+        "date": "2026-12-02",
+        "python": "3.12.2",
+        "platform": "Darwin arm64",
+        "tests_collected": 58,
+        "tests_passed": 56,
+        "tests_skipped": 2,
+        "integration_tests": 12,
+        "test_groups": {
+          "cli": 12,
+          "failure_injection": 15,
+          "core": 31
+        },
+        "skip_reason": "Local filesystem aliases two within-tree case/Unicode collision spellings; cross-tree collision checks passed.",
+        "checks": {
+          "ruff_lint": "PASS",
+          "ruff_format": "PASS",
+          "pytest": "PASS",
+          "coverage": "PASS",
+          "pip_check": "PASS",
+          "pip_audit": "PASS",
+          "sdist": "PASS",
+          "wheel": "PASS",
+          "installed_wheel": "PASS",
+          "demo": "PASS"
+        },
+        "coverage": {
+          "covered_lines": 418,
+          "num_statements": 464,
+          "percent_covered": 87.18354430379746,
+          "percent_covered_display": "87",
+          "missing_lines": 46,
+          "excluded_lines": 0,
+          "percent_statements_covered": 90.08620689655173,
+          "percent_statements_covered_display": "90",
+          "num_branches": 168,
+          "num_partial_branches": 35,
+          "covered_branches": 133,
+          "missing_branches": 35,
+          "percent_branches_covered": 79.16666666666667,
+          "percent_branches_covered_display": "79"
+        },
+        "audit": {
+          "dependencies": 39,
+          "known_vulnerabilities": 0,
+          "ignored_findings": 0
+        },
+        "sanitizers": "Not applicable to this pure Python implementation; no C sanitizer results claimed.",
+        "learning": {
+          "documentationReviewed": false,
+          "personalWalkthrough": false,
+          "independentChange": false
+        }
+      },
+      "challenge": "Three-way baseline manifest for safe updates; unimplemented.",
+      "clean_macos_archive": "PASS",
+      "linux_tests_passed": 58,
+      "linux_tests_skipped": 0,
+      "linux_python": "3.12.16",
+      "clean_macos_archive_sha": "8bad0a7cbba40c2e305a68836996af3b081261e1"
+    },
+    {
+      "id": "046",
+      "title": "CPU Scheduling Simulator",
+      "repository": "davidkairu1999/046-cpu-scheduling-simulator",
+      "status": "PASS",
+      "sha": "6d021ff4a7156f1e8ddd5e777ffb8f885b2d747c",
+      "ci_run": 47029236014,
+      "ci_url": "https://github.com/davidkairu1999/046-cpu-scheduling-simulator/actions/runs/47029236014",
+      "verified_blob_count": 20,
+      "verification": {
+        "project": "046",
+        "date": "2026-12-02",
+        "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+        "platform": "Darwin arm64",
+        "python": "Python 3.10.11",
+        "unit_cases": 10,
+        "unit_assertions": 364234,
+        "randomized_simulations": 600,
+        "integration_tests": 17,
+        "checks": {
+          "normal": "PASS",
+          "debug": "PASS",
+          "test": "PASS",
+          "asan": "PASS",
+          "ubsan": "PASS",
+          "coverage": "PASS",
+          "demo": "PASS"
+        },
+        "coverage": {
+          "branches": {
+            "count": 342,
+            "covered": 300,
+            "notcovered": 42,
+            "percent": 87.71929824561403
+          },
+          "functions": {
+            "count": 22,
+            "covered": 22,
+            "percent": 100
+          },
+          "instantiations": {
+            "count": 23,
+            "covered": 23,
+            "percent": 100
+          },
+          "lines": {
+            "count": 364,
+            "covered": 358,
+            "percent": 98.35164835164835
+          },
+          "mcdc": {
+            "count": 0,
+            "covered": 0,
+            "notcovered": 0,
+            "percent": 0
+          },
+          "regions": {
+            "count": 533,
+            "covered": 506,
+            "notcovered": 27,
+            "percent": 94.93433395872421
+          }
+        },
+        "audit": "Not applicable: no third-party C runtime dependencies; no vulnerability-audit result claimed.",
+        "tsan": "Not applicable: single-threaded simulation.",
+        "learning": {
+          "documentationReviewed": false,
+          "personalWalkthrough": false,
+          "independentChange": false
+        }
+      },
+      "challenge": "Preemptive Shortest Remaining Time First; unimplemented.",
+      "clean_macos_archive": "PASS",
+      "clean_macos_archive_sha": "6d021ff4a7156f1e8ddd5e777ffb8f885b2d747c"
+    },
+    {
+      "id": "047",
+      "title": "Virtual File System",
+      "repository": "davidkairu1999/047-virtual-file-system",
+      "status": "PASS",
+      "sha": "2f7b3c8e7a7e25f966078f6d06486529b072a97d",
+      "ci_run": 47030896103,
+      "ci_url": "https://github.com/davidkairu1999/047-virtual-file-system/actions/runs/47030896103",
+      "verified_blob_count": 21,
+      "verification": {
+        "project": "047",
+        "date": "2026-12-02",
+        "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+        "platform": "Darwin arm64",
+        "python": "Python 3.10.11",
+        "unit_cases": 12,
+        "unit_assertions": 343406,
+        "randomized_operations": 2000,
+        "integration_tests": 16,
+        "checks": {
+          "normal": "PASS",
+          "debug": "PASS",
+          "test": "PASS",
+          "asan": "PASS",
+          "ubsan": "PASS",
+          "coverage": "PASS",
+          "demo": "PASS",
+          "clang_static_analysis": "PASS"
+        },
+        "coverage": {
+          "branches": {
+            "count": 544,
+            "covered": 402,
+            "notcovered": 142,
+            "percent": 73.89705882352942
+          },
+          "functions": {
+            "count": 33,
+            "covered": 33,
+            "percent": 100
+          },
+          "instantiations": {
+            "count": 36,
+            "covered": 36,
+            "percent": 100
+          },
+          "lines": {
+            "count": 450,
+            "covered": 443,
+            "percent": 98.44444444444444
+          },
+          "mcdc": {
+            "count": 0,
+            "covered": 0,
+            "notcovered": 0,
+            "percent": 0
+          },
+          "regions": {
+            "count": 842,
+            "covered": 759,
+            "notcovered": 83,
+            "percent": 90.14251781472684
+          }
+        },
+        "static_analysis": "clang --analyze on src/vfs.c and src/main.c: exit 0, zero diagnostics.",
+        "audit": "Not applicable: no third-party C runtime dependencies; no vulnerability-audit result claimed.",
+        "tsan": "Not applicable: single-threaded simulator.",
+        "learning": {
+          "documentationReviewed": false,
+          "personalWalkthrough": false,
+          "independentChange": false
+        }
+      },
+      "challenge": "Validated versioned image export/import with transactional import; unimplemented.",
+      "clean_macos_archive": "PASS",
+      "clean_macos_archive_sha": "2f7b3c8e7a7e25f966078f6d06486529b072a97d"
+    },
+    {
+      "id": "048",
+      "title": "Concurrent Job Scheduler",
+      "repository": "davidkairu1999/048-concurrent-job-scheduler",
+      "status": "PASS",
+      "sha": "7dc99e20a8af46b567650ed4a9074e35315b406f",
+      "ci_run": 47032801592,
+      "ci_url": "https://github.com/davidkairu1999/048-concurrent-job-scheduler/actions/runs/47032801592",
+      "verified_blob_count": 26,
+      "verification": {
+        "project": "048",
+        "date": "2026-12-02",
+        "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+        "platform": "Darwin arm64",
+        "python": "Python 3.10.11",
+        "unit_cases": 12,
+        "unit_assertions": 19586,
+        "stress_repetitions": 30,
+        "stress_jobs_per_repetition": 64,
+        "integration_tests": 17,
+        "checks": {
+          "normal": "PASS",
+          "debug": "PASS",
+          "test": "PASS",
+          "asan": "PASS",
+          "ubsan": "PASS",
+          "tsan": "PASS",
+          "coverage": "PASS",
+          "demo": "PASS",
+          "static_analysis": "PASS"
+        },
+        "coverage": {
+          "branches": {
+            "count": 396,
+            "covered": 345,
+            "notcovered": 51,
+            "percent": 87.12121212121212
+          },
+          "functions": {
+            "count": 23,
+            "covered": 23,
+            "percent": 100
+          },
+          "instantiations": {
+            "count": 25,
+            "covered": 25,
+            "percent": 100
+          },
+          "lines": {
+            "count": 379,
+            "covered": 359,
+            "percent": 94.72295514511873
+          },
+          "mcdc": {
+            "count": 0,
+            "covered": 0,
+            "notcovered": 0,
+            "percent": 0
+          },
+          "regions": {
+            "count": 605,
+            "covered": 568,
+            "notcovered": 37,
+            "percent": 93.88429752066115
+          }
+        },
+        "audit": "Not applicable: no third-party C runtime dependencies; no vulnerability-audit result claimed.",
+        "tsan": {
+          "status": "pass",
+          "stage": "full suite",
+          "reason": ""
+        },
+        "learning": {
+          "documentationReviewed": false,
+          "personalWalkthrough": false,
+          "independentChange": false
+        }
+      },
+      "challenge": "Synchronized queued-job cancellation; unimplemented.",
+      "clean_macos_archive": "PASS",
+      "linux_tsan": {
+        "status": "PASS",
+        "scope": "full suite",
+        "job_id": 144001533623
+      },
+      "clean_macos_archive_sha": "7dc99e20a8af46b567650ed4a9074e35315b406f"
+    },
+    {
+      "id": "049",
+      "title": "Network Protocol Inspector",
+      "repository": "davidkairu1999/049-network-protocol-inspector",
+      "status": "PASS",
+      "sha": "5ca32e49985b5a10fec2888fb8bd9e60f8e4ef59",
+      "ci_run": 47034781004,
+      "ci_url": "https://github.com/davidkairu1999/049-network-protocol-inspector/actions/runs/47034781004",
+      "verified_blob_count": 23,
+      "verification": {
+        "project": 49,
+        "title": "Network Protocol Inspector",
+        "verification_date": "2026-12-02",
+        "scope": "Local macOS verification; published SHA and matching Linux CI are verified separately during release.",
+        "platform": "macOS-26.7.4-arm64-arm-64bit",
+        "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+        "python": "Python 3.10.11",
+        "checks": {
+          "normal_build": "PASS",
+          "debug_build": "PASS",
+          "unit_tests": "PASS",
+          "cli_tests": "PASS",
+          "asan": "PASS",
+          "ubsan": "PASS",
+          "static_analysis": "PASS",
+          "demo": "PASS"
+        },
+        "tests": {
+          "unit_cases": 13,
+          "unit_assertions": 58501,
+          "cli_methods": 17,
+          "skipped": 0,
+          "deterministic_parser_mutations": 3000,
+          "raw_packet_decodes_in_mutation_loop": 3000,
+          "seeded_cli_mutations": 24
+        },
+        "coverage": {
+          "tool": "LLVM llvm-profdata/llvm-cov",
+          "scope": [
+            "src/inspector.c",
+            "src/main.c"
+          ],
+          "test_sources_excluded": true,
+          "includes_fault_instrumented_cli": true,
+          "lines": {
+            "count": 397,
+            "covered": 392,
+            "percent": 98.74055415617129
+          },
+          "branches": {
+            "count": 224,
+            "covered": 210,
+            "notcovered": 14,
+            "percent": 93.75
+          },
+          "functions": {
+            "count": 13,
+            "covered": 13,
+            "percent": 100
+          }
+        },
+        "sanitizers": {
+          "address": "All 13 unit cases and 17 CLI methods passed in separate AddressSanitizer build.",
+          "undefined": "All 13 unit cases and 17 CLI methods passed with undefined behavior recovery disabled.",
+          "thread": "Not applicable: single-threaded application."
+        },
+        "static_analysis": {
+          "command": "make analyze",
+          "exit_status": 0,
+          "diagnostics": 0,
+          "limit": "A bounded static-analysis observation, not a proof of correctness."
+        },
+        "limits": {
+          "file_bytes": 16777216,
+          "records": 4096,
+          "captured_bytes_per_record": 65535
+        },
+        "demo": {
+          "command": "make demo",
+          "driver_exit": 0,
+          "inspector_exit": 1,
+          "explanation": "Generated fixture intentionally contains one packet in each of six exclusive classes, including TRUNCATED and MALFORMED."
+        },
+        "raw_logs": [
+          "build/release-evidence/initial-build.log",
+          "build/release-evidence/normal-debug.log",
+          "build/release-evidence/test.log",
+          "build/release-evidence/asan.log",
+          "build/release-evidence/ubsan.log",
+          "build/release-evidence/coverage.log",
+          "build/release-evidence/analyze.log",
+          "build/release-evidence/demo.log"
+        ],
+        "limitations": [
+          "Only classic PCAP 2.4 with exact Ethernet link word 1.",
+          "Checksums, option contents, fragment geometry and TCP state are not validated.",
+          "No live capture, networking, payload output, reassembly or IPv6 decoding.",
+          "Stable caller-owned files and immutable parser input are required.",
+          "No standard-library C dependency vulnerability audit is claimed."
+        ],
+        "learning": {
+          "documentationReviewed": false,
+          "personalWalkthrough": false,
+          "independentChange": false
+        },
+        "reserved_challenge": "Bounded IPv6 fixed-header decoding with documented unsupported extension-header behavior; unimplemented."
+      },
+      "challenge": "Bounded IPv6 fixed-header decoding; unimplemented.",
+      "clean_macos_archive": "PASS",
+      "clean_macos_archive_sha": "5ca32e49985b5a10fec2888fb8bd9e60f8e4ef59"
+    },
+    {
+      "id": "050",
+      "title": "Embedded Storage Engine",
+      "repository": "davidkairu1999/050-embedded-storage-engine",
+      "status": "PASS",
+      "sha": "778e87ba050fe1ecd7d2843469c276f1acf355a5",
+      "ci_run": 47036936829,
+      "ci_url": "https://github.com/davidkairu1999/050-embedded-storage-engine/actions/runs/47036936829",
+      "verified_blob_count": 25,
+      "verification": {
+        "project": "050",
+        "date": "2026-12-02",
+        "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+        "platform": "Darwin arm64",
+        "python": "Python 3.10.11",
+        "unit_cases": 13,
+        "unit_assertions": 26144,
+        "randomized_operations": 300,
+        "integration_tests": 17,
+        "assertion_count_note": "Recorded local count; path-component fault sweeps can produce different assertion counts on another host.",
+        "checks": {
+          "normal": "PASS",
+          "debug": "PASS",
+          "test": "PASS",
+          "asan": "PASS",
+          "ubsan": "PASS",
+          "coverage": "PASS",
+          "analyze": "PASS",
+          "demo": "PASS"
+        },
+        "coverage": {
+          "branches": {
+            "count": 506,
+            "covered": 456,
+            "notcovered": 50,
+            "percent": 90.11857707509881
+          },
+          "functions": {
+            "count": 37,
+            "covered": 37,
+            "percent": 100
+          },
+          "instantiations": {
+            "count": 43,
+            "covered": 43,
+            "percent": 100
+          },
+          "lines": {
+            "count": 433,
+            "covered": 425,
+            "percent": 98.15242494226328
+          },
+          "mcdc": {
+            "count": 0,
+            "covered": 0,
+            "notcovered": 0,
+            "percent": 0
+          },
+          "regions": {
+            "count": 816,
+            "covered": 793,
+            "notcovered": 23,
+            "percent": 97.18137254901961
+          }
+        },
+        "static_analysis": "Clang analyzer on src/main.c, src/db.c, src/io.c and src/format.c: exit 0, zero diagnostics.",
+        "directory_fsync": "PASS on owned macOS temporary directories during actual initialization tests; both file and parent fsync are mandatory. Linux result belongs to matching CI.",
+        "durability_scope": "Acknowledgment follows successful complete append and OS fsync; injected errors and restart tests do not prove physical power-loss durability.",
+        "audit": "Not applicable: no third-party C runtime dependencies; no vulnerability-audit result claimed.",
+        "tsan": "Not applicable: single-owner, single-threaded engine; lifetime advisory flock serializes cooperating processes.",
+        "learning": {
+          "documentationReviewed": false,
+          "personalWalkthrough": false,
+          "independentChange": false
+        }
+      },
+      "challenge": "Offline compaction to an exclusively created new database; unimplemented.",
+      "clean_macos_archive": "PASS",
+      "clean_macos_archive_sha": "778e87ba050fe1ecd7d2843469c276f1acf355a5",
+      "linux_verification": {
+        "job_id": 144015392602,
+        "compiler": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+        "python": "Python 3.12.3",
+        "unit_cases": 13,
+        "unit_assertions": 26128,
+        "integration_tests": 17,
+        "asan": "PASS",
+        "ubsan": "PASS",
+        "static_analysis": "PASS",
+        "directory_fsync": "PASS"
+      }
+    }
+  ],
+  "portfolio": {
+    "repository": "davidkairu1999/davidkairu1999.github.io",
+    "sha": "0030fa241963c337d65516067cf22234182fa35e",
+    "ci_run": 47037689286,
+    "ci_url": "https://github.com/davidkairu1999/davidkairu1999.github.io/actions/runs/47037689286",
+    "deployment": "PASS",
+    "verified_blobs": 91,
+    "local_quality": {
+      "install": {
+        "exit": 0,
+        "seconds": 2.38
+      },
+      "lint": {
+        "exit": 0,
+        "seconds": 1.68
+      },
+      "typecheck": {
+        "exit": 0,
+        "seconds": 1.61
+      },
+      "unit": {
+        "exit": 0,
+        "seconds": 3.36
+      },
+      "build": {
+        "exit": 0,
+        "seconds": 1.85
+      },
+      "browser": {
+        "exit": 0,
+        "seconds": 19.51
+      },
+      "audit": {
+        "exit": 0,
+        "seconds": 0.88,
+        "metadata": {
+          "vulnerabilities": {
+            "info": 0,
+            "low": 0,
+            "moderate": 0,
+            "high": 0,
+            "critical": 0,
+            "total": 0
+          },
+          "dependencies": {
+            "prod": 4,
+            "dev": 280,
+            "optional": 47,
+            "peer": 0,
+            "peerOptional": 0,
+            "total": 283
+          }
+        }
+      }
+    },
+    "unit_tests": 77,
+    "local_browser_tests": 56,
+    "ci_browser_tests": 56,
+    "live_verification": "PASS",
+    "live_url": "https://davidkairu1999.github.io/#project100",
+    "live_browser_tests": 56,
+    "live_browser_seconds": 26.7,
+    "live_assets": [
+      {
+        "id": "041",
+        "path": "/demos/project-041-terminal.png",
+        "http_status": 200,
+        "sha256": "e2906fcb9beebbde9e18ee11bf6fd307a57302421d9291212559fb5e218014bb",
+        "bytes": 99846
+      },
+      {
+        "id": "042",
+        "path": "/demos/project-042-terminal.png",
+        "http_status": 200,
+        "sha256": "96df8447b4974e809d39cc5ec4d41efa806965802075eac180fc4fed36d48c9a",
+        "bytes": 110544
+      },
+      {
+        "id": "043",
+        "path": "/demos/project-043-terminal.png",
+        "http_status": 200,
+        "sha256": "38a42ec4e1a7e0ad035140f96a233817ab67ce95074fca112964cab9cb10114a",
+        "bytes": 99395
+      },
+      {
+        "id": "044",
+        "path": "/demos/project-044-terminal.png",
+        "http_status": 200,
+        "sha256": "6ed852352027ca2753987716ed2b76321d70e9e4093273668ad85117701f19db",
+        "bytes": 128917
+      },
+      {
+        "id": "045",
+        "path": "/demos/project-045-terminal.png",
+        "http_status": 200,
+        "sha256": "fe83ba72c7b0ad30935880e07014815098bc3b5bc23c3f78d8a4c12ee5a06a51",
+        "bytes": 292240
+      },
+      {
+        "id": "046",
+        "path": "/demos/project-046-terminal.png",
+        "http_status": 200,
+        "sha256": "29ef3c08f410aa3a96f8229f10d4715d9aaad32fea15676d01d07d160a124dff",
+        "bytes": 218820
+      },
+      {
+        "id": "047",
+        "path": "/demos/project-047-terminal.png",
+        "http_status": 200,
+        "sha256": "c019e766621e568c3c272d910016ec4940d42b111c8dc9415f18042ed15136fc",
+        "bytes": 112026
+      },
+      {
+        "id": "048",
+        "path": "/demos/project-048-terminal.png",
+        "http_status": 200,
+        "sha256": "6f77a2cca7dd66f17490cfa4ab16af84ae3bdd41b006aa22183a26ebc4f23aed",
+        "bytes": 104777
+      },
+      {
+        "id": "049",
+        "path": "/demos/project-049-terminal.png",
+        "http_status": 200,
+        "sha256": "1484873a73cc4c572f0abfc170077455606d375f2530f539a3dac6c8404be679",
+        "bytes": 269928
+      },
+      {
+        "id": "050",
+        "path": "/demos/project-050-terminal.png",
+        "http_status": 200,
+        "sha256": "b03c337a643441ea7ae86acde3f4acd4b1b7bce4923a6b882f8755222d32b6bf",
+        "bytes": 181072
+      }
+    ],
+    "source_web_links": {
+      "verified": 10,
+      "http_status": 200,
+      "redirects": 0,
+      "checked_at_utc": "2026-12-03T04:48:23Z"
+    },
+    "visual_widths": [
+      375,
+      768,
+      1440
+    ],
+    "visual_review": "PASS; dense terminal text needs enlargement on narrow screens; text transcripts remain available in repositories."
+  },
+  "successful_releases": 10,
+  "counts": {
+    "Implemented": 50,
+    "Planned": 50,
+    "Completed": 0
+  },
+  "index": {
+    "repository": "davidkairu1999/project100-index",
+    "data_sha": "8a3ee767d426f9120c64790136a844cb7cf62e13",
+    "remote_readme_sha256": "901fd23475dbfc72253eb0b32421eafa2809603954cd4351cd086363dc1901c1",
+    "verified_blobs_at_data_commit": 2,
+    "remote_verification": "PASS",
+    "evidence_note": "The synchronized data commit is immutable. The report and this checkpoint are published in a subsequent documentation commit."
+  },
+  "preservation": {
+    "prior_project_repositories": 40,
+    "head_and_status_matches": 40,
+    "prior_repositories_clean": 40,
+    "prior_public_files_byte_identical": 45,
+    "prior_demo_assets_byte_identical": 41,
+    "curriculum_sha256": "85b89abe64a1bc13a3a03cca4ce8d981567cd54ede3a49ba3dd2e35e3245e030",
+    "original_ids_titles_levels_order_preserved": true,
+    "protected_index_rows": "001\u2013040 and051\u2013100 unchanged",
+    "prior_catalog_and_learning_flags_preserved": true,
+    "profile_repository_modified": false,
+    "global_identity_or_authentication_modified": false,
+    "project051_started": false,
+    "result": "PASS"
+  },
+  "learning": {
+    "documentationReviewed": false,
+    "personalWalkthrough": false,
+    "independentChange": false,
+    "reserved_challenges": "All ten remain unimplemented."
+  },
+  "unresolved_blockers": []
+}
