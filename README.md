@@ -10,9 +10,9 @@ Project 000 (Professional Developer Portfolio): implemented and deployed; person
 
 Completed: 0 / 100
 
-Implemented: 60 / 100. Personal documentation review, walkthroughs and independent changes remain pending.
+Implemented: 70 / 100. Personal documentation review, walkthroughs and independent changes remain pending.
 
-Planned: 40 / 100.
+Planned: 30 / 100.
 
 ## Curriculum
 
@@ -136,16 +136,16 @@ Statuses reflect verified implementation and publication. Completed additionally
 
 | ID | Project | Status |
 |---|---|---|
-| 061 | Automated ETL Pipeline | Planned |
-| 062 | Data Quality Validation Engine | Planned |
-| 063 | Analytical Data Warehouse | Planned |
-| 064 | Event Streaming Pipeline | Planned |
-| 065 | Incremental Data Synchronization | Planned |
-| 066 | Distributed Data Processing | Planned |
-| 067 | Data Workflow Orchestrator | Planned |
-| 068 | Real-Time Analytics Engine | Planned |
-| 069 | Data Lineage Tracker | Planned |
-| 070 | Mini Lakehouse Platform | Planned |
+| 061 | Automated ETL Pipeline | Implemented — [Source](https://github.com/davidkairu1999/061-automated-etl-pipeline) |
+| 062 | Data Quality Validation Engine | Implemented — [Source](https://github.com/davidkairu1999/062-data-quality-validation-engine) |
+| 063 | Analytical Data Warehouse | Implemented — [Source](https://github.com/davidkairu1999/063-analytical-data-warehouse) |
+| 064 | Event Streaming Pipeline | Implemented — [Source](https://github.com/davidkairu1999/064-event-streaming-pipeline) |
+| 065 | Incremental Data Synchronization | Implemented — [Source](https://github.com/davidkairu1999/065-incremental-data-synchronization) |
+| 066 | Distributed Data Processing | Implemented — [Source](https://github.com/davidkairu1999/066-distributed-data-processing) |
+| 067 | Data Workflow Orchestrator | Implemented — [Source](https://github.com/davidkairu1999/067-data-workflow-orchestrator) |
+| 068 | Real-Time Analytics Engine | Implemented — [Source](https://github.com/davidkairu1999/068-real-time-analytics-engine) |
+| 069 | Data Lineage Tracker | Implemented — [Source](https://github.com/davidkairu1999/069-data-lineage-tracker) |
+| 070 | Mini Lakehouse Platform | Implemented — [Source](https://github.com/davidkairu1999/070-mini-lakehouse-platform) |
 
 ### Level 8 — AI and ML Engineering
 
