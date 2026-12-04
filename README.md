@@ -10,9 +10,9 @@ Project 000 (Professional Developer Portfolio): implemented and deployed; person
 
 Completed: 0 / 100
 
-Implemented: 50 / 100. Personal documentation review, walkthroughs and independent changes remain pending.
+Implemented: 60 / 100. Personal documentation review, walkthroughs and independent changes remain pending.
 
-Planned: 50 / 100.
+Planned: 40 / 100.
 
 ## Curriculum
 
@@ -121,16 +121,16 @@ Statuses reflect verified implementation and publication. Completed additionally
 
 | ID | Project | Status |
 |---|---|---|
-| 051 | Containerized Application Stack | Planned |
-| 052 | Automated CI/CD Pipeline | Planned |
-| 053 | Serverless API | Planned |
-| 054 | Cloud Infrastructure as Code | Planned |
-| 055 | Kubernetes Application Deployment | Planned |
-| 056 | Application Monitoring Stack | Planned |
-| 057 | Centralized Logging Pipeline | Planned |
-| 058 | Blue-Green Deployment System | Planned |
-| 059 | Cloud Cost Monitoring Tool | Planned |
-| 060 | Developer Self-Service Platform | Planned |
+| 051 | Containerized Application Stack | Implemented — [Source](https://github.com/davidkairu1999/051-containerized-application-stack) |
+| 052 | Automated CI/CD Pipeline | Implemented — [Source](https://github.com/davidkairu1999/052-automated-ci-cd-pipeline) |
+| 053 | Serverless API | Implemented — [Source](https://github.com/davidkairu1999/053-serverless-api) |
+| 054 | Cloud Infrastructure as Code | Implemented — [Source](https://github.com/davidkairu1999/054-cloud-infrastructure-as-code) |
+| 055 | Kubernetes Application Deployment | Implemented — [Source](https://github.com/davidkairu1999/055-kubernetes-application-deployment) |
+| 056 | Application Monitoring Stack | Implemented — [Source](https://github.com/davidkairu1999/056-application-monitoring-stack) |
+| 057 | Centralized Logging Pipeline | Implemented — [Source](https://github.com/davidkairu1999/057-centralized-logging-pipeline) |
+| 058 | Blue-Green Deployment System | Implemented — [Source](https://github.com/davidkairu1999/058-blue-green-deployment-system) |
+| 059 | Cloud Cost Monitoring Tool | Implemented — [Source](https://github.com/davidkairu1999/059-cloud-cost-monitoring-tool) |
+| 060 | Developer Self-Service Platform | Implemented — [Source](https://github.com/davidkairu1999/060-developer-self-service-platform) |
 
 ### Level 7 — Data Engineering
 
