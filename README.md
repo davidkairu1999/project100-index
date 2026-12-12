@@ -10,9 +10,9 @@ Project 000 (Professional Developer Portfolio): implemented and deployed; person
 
 Completed: 0 / 100
 
-Implemented: 70 / 100. Personal documentation review, walkthroughs and independent changes remain pending.
+Implemented: 80 / 100. Personal documentation review, walkthroughs and independent changes remain pending.
 
-Planned: 30 / 100.
+Planned: 20 / 100.
 
 ## Curriculum
 
@@ -151,16 +151,16 @@ Statuses reflect verified implementation and publication. Completed additionally
 
 | ID | Project | Status |
 |---|---|---|
-| 071 | Machine Learning Prediction API | Planned |
-| 072 | Recommendation Engine | Planned |
-| 073 | Semantic Search Engine | Planned |
-| 074 | Document Intelligence Platform | Planned |
-| 075 | Retrieval-Augmented Generation System | Planned |
-| 076 | Local LLM Inference Gateway | Planned |
-| 077 | Tool-Calling AI Agent | Planned |
-| 078 | AI Agent Evaluation Framework | Planned |
-| 079 | MLOps Training Pipeline | Planned |
-| 080 | Intelligent Workflow Automation Engine | Planned |
+| 071 | Machine Learning Prediction API | Implemented — [Source](https://github.com/davidkairu1999/071-machine-learning-prediction-api) |
+| 072 | Recommendation Engine | Implemented — [Source](https://github.com/davidkairu1999/072-recommendation-engine) |
+| 073 | Semantic Search Engine | Implemented — [Source](https://github.com/davidkairu1999/073-semantic-search-engine) |
+| 074 | Document Intelligence Platform | Implemented — [Source](https://github.com/davidkairu1999/074-document-intelligence-platform) |
+| 075 | Retrieval-Augmented Generation System | Implemented — [Source](https://github.com/davidkairu1999/075-retrieval-augmented-generation-system) |
+| 076 | Local LLM Inference Gateway | Implemented — [Source](https://github.com/davidkairu1999/076-local-llm-inference-gateway) |
+| 077 | Tool-Calling AI Agent | Implemented — [Source](https://github.com/davidkairu1999/077-tool-calling-ai-agent) |
+| 078 | AI Agent Evaluation Framework | Implemented — [Source](https://github.com/davidkairu1999/078-ai-agent-evaluation-framework) |
+| 079 | MLOps Training Pipeline | Implemented — [Source](https://github.com/davidkairu1999/079-mlops-training-pipeline) |
+| 080 | Intelligent Workflow Automation Engine | Implemented — [Source](https://github.com/davidkairu1999/080-intelligent-workflow-automation-engine) |
 
 ### Level 9 — Distributed Systems
 
